@@ -1,0 +1,103 @@
+SN,Production,Movie,Genre,Rating,Lead_actor,Year_release,Budget,Verdict
+1,Yash Raj Films,Pathaan,Action,4.2,Shahrukh Khan,2023,2500000000.0,All Time Blockbuster
+2,Arka Media Works,Baahubali 2 The Conclusion,Action,4.6,Prabhas,2017,2500000000.0,All Time Blockbuster
+3,Hombale Films,KGF Chapter 2,Fictional,4.8,Yash,2022,1000000000.0,All Time Blockbuster
+4,Amir Khan Productions,Dangal,Documentary,3.8,Amir Khan,2018,700000000.0,All Time Blockbuster
+5,Rajkumar Hirani Films,Sanju,Documentary,4.7,Ranbeer Kapoor,2019,1000000000.0,All Time Blockbuster
+6,Vinod Chopra Films,PK,Comedy,4.2,Amir Khan,2016,850000000.0,All Time Blockbuster
+7,Yash Raj Films,Tiger Zinda Hai,Action,3.6,Salman Khan,2014,2100000000.0,Blockbuster
+8,Salman Khan Films,Bajrangi Bhaijaan,Drama,3.5,Salman Khan,2015,900000000.0,All Time Blockbuster
+9,Yash Raj Films,War,Action,3.3,Hritik Roshan,2020,1500000000.0,Blockbuster
+10,Bhansali Productions,Padmaavat,Historical-drama,3.7,Deepika Padukone,2019,2150000000.0,Blockbuster
+11,Yash Raj Films,Sultan,Drama,3.2,Salman Khan,2018,800000000.0,Blockbuster
+12,T-series,Kabir Singh,Action,4.2,Shahid Kapoor,2019,550000000.0,All Time Blockbuster
+13,T-series,Tanhaji: The Unsung Warrior,Historical-drama,2.8,Ajay Dewgan,2019,1500000000.0,Blockbuster
+14,DVV Entertainment,RRR,Action,5.0,Ram Charan,2021,5500000000.0,Blockbuster
+15,Yash Raj Films,Dhoom 3,Action,3.6,Amir Khan,2015,1750000000.0,All Time Blockbuster
+16,Zee studios,The Kashmir Files,Drama,4.7,Anupam Kher,2022,200000000.0,All Time Blockbuster
+17,Dharma Productions,Brahmastra Part One: Shiva,Thriller,4.3,Ranbeer Kapoor,2022,3500000000.0,Hit
+18,Aditya Dhar,URI The Surgical Strike,Action,4.6,Vicky Kaushal,2019,700000000.0,All Time Blockbuster
+19,Rohit Shetty And Team,All The Best,Comedy,3.6,Ajay Dewgan,2016,1100000000.0,Above Average
+20,Panorama studios,Drishyam 2,Thriller,2.7,Ajay Dewgan,2020,500000000.0,All Time Blockbuster
+21,Fortune films,Kick,Drama,3.5,Salman Khan,2014,1000000000.0,SuperHit
+22,T-series,Krrish 3,Action,3.1,Hritik Roshan,2015,940000000.0,Blockbuster
+23,Bhansali Productions,Chennai Express,Comedy,4.1,Shahrukh Khan,2015,1150000000.0,SuperHit
+24,DVV Entertainment,Bharat,Drama,1.9,Salman Khan,2019,1650000000.0,Hit
+25,Aditya Dhar,Housefull 4,Comedy,3.8,Akshay Kumar,2018,1750000000.0,SuperHit
+26,Zee studios,Prem Ratan Dhan Payo,Drama,3.2,Salman Khan,2017,1800000000.0,SuperHit
+27,Panorama studios,Golmaal Again,Comedy,3.1,Ajay Dewgan,2017,800000000.0,Blockbuster
+28,Yash Raj Films,Good Newwz,Comedy,3.4,Akshay Kumar,2020,600000000.0,Blockbuster
+29,Fox Star Studios,Mission Mangal,Drama,4.1,Akshay Kumar,2019,400000000.0,Blockbuster
+30,Fox Star Studios,3 Idiots,Comedy,4.9,Amir Khan,2016,550000000.0,All Time Blockbuster
+31,Salman Khan Films,Happy New Year,Drama,4.1,Shahrukh Khan,2018,1500000000.0,Hit
+32,DVV Entertainment,Ek Tha Tiger,Action,3.3,Salman Khan,2017,750000000.0,Blockbuster
+33,Zee studios,Sooryavanshi,Action,2.9,Akshay Kumar,2019,1800000000.0,SuperHit
+34,Yash Raj Films,Khoobsurat,Drama,2.8,Sonam Kapoor,2015,60000000.0,Above Average
+35,T-series,Yeh Jawaani Hai Deewani,Comedy,4.7,Ranvir Singh,2016,750000000.0,Blockbuster
+36,Aditya Dhar,Bhool Bhulaiyaa 2,Horror,3.8,Kartik Aryan,2020,800000000.0,Blockbuster
+37,Bhansali Productions,Bajirao Mastani,Historical drama,3.6,Ranvir Singh,2014,1450000000.0,Hit
+38,Aditya Dhar,Bang Bang!,Action,3.1,Hritik Roshan,2016,1600000000.0,Hit
+39,Panorama studios,Race 3,Action,3.2,Salman Khan,2018,1700000000.0,Average
+40,DVV Entertainment,Baaghi 2,Action,3.6,Tiger Shroff,2017,750000000.0,Blockbuster
+41,Yash Raj Films,Raees,Drama,4.2,Shahrukh Khan,2019,920000000.0,Hit
+42,Fox Star Studios,Kesari,Historical drama,4.4,Akshay Kumar,2019,1000000000.0,Hit
+43,Panorama studios,Total Dhamaal,Comedy,4.3,Anil Kapoor,2019,1050000000.0,SuperHit
+44,Yash Raj Films,Dabangg 2,Comedy,4.7,Salman Khan,2017,840000000.0,Blockbuster
+45,Yash Raj Films,Chhichhore,Comedy,4.9,Sushant Singh Rajput,2018,700000000.0,Blockbuster
+46,Fox Star Studios,Tanu Weds Manu Returns,Comedy,2.9,Kangana Ranaut,2015,390000000.0,Blockbuster
+47,Amir Khan Productions,Bodyguard,Drama,3.5,Salman Khan,2014,600000000.0,Blockbuster
+48,Salman Khan Films,Dilwale,Comedy,2.9,Shahrukh Khan,2014,1650000000.0,Average
+49,Panorama studios,Super 30,Drama,4.4,Hritik Roshan,2018,600000000.0,SuperHit
+50,Zee studios,Tu Jhoothi Main Makkar,Drama,3.2,Ranbeer Kapoor,2022,700000000.0,Hit
+51,T-series,Dabangg 3,Drama,2.1,Salman Khan,2019,900000000.0,Average
+52,Zee studios,Saaho,Action,3.1,Prabhas,2020,3500000000.0,Below Average
+53,Rajkumar Hirani Films,Thugs Of Hindostan,Comedy,1.2,Amir Khan,2019,3000000000.0,Disaster
+54,Bhansali Productions,Dream Girl,Comedy,2.3,Ayushman Khurana,2021,300000000.0,SuperHit
+55,Salman Khan Films,Singham Returns,Action,3.1,Ajay Dewgan,2017,1050000000.0,SuperHit
+56,Amir Khan Productions,Dabangg,Action,4.2,Salman Khan,2016,420000000.0,Blockbuster
+57,Zee studios,Gully Boy,Drama,3.2,Ranveer Singh,2019,600000000.0,SuperHit
+58,T-series,Judwaa 2,Comedy,2.3,Varun Dhawan,2018,650000000.0,SuperHit
+59,Rajkumar Hirani Films,Badhaai Ho,Comedy,3.1,Ayushman Khurana,2019,230000000.0,Blockbuster
+60,Rajkumar Hirani Films,The Kerala Story,Drama,4.3,Adah Sharma ,2018,150000000.0,Blockbuster
+61,Yash Raj Films,Toilet Ek Prem Katha,Comedy,2.4,Akshay Kumar,2016,180000000.0,SuperHit
+62,Salman Khan Films,Rowdy Rathore,Comedy,1.3,Akshay Kumar,2009,450000000.0,Blockbuster
+63,T-series,M.S. Dhoni: The Untold Story,Historical drama,4.2,Sushant Singh Rajput,2013,1040000000.0,Hit
+64,Salman Khan Films,Gangubai Kathiawadi,Historical drama,1.2,Alia Bhatt,2021,1800000000.0,Hit
+65,Yash Raj Films,Stree,Comedy,3.4,Raj Kumar Rao,2018,300000000.0,Blockbuster
+66,Zee studios,Airlift,Historical drama,2.3,Akshay Kumar,2017,300000000.0,SuperHit
+67,Fox Star Studios,Avatar: The Way of Water,Action,1.2,Sam Worthington ,2014,32000000000.0,Blockbuster
+68,Yash Raj Films,Rustom,Historical drama,4.3,Akshay Kumar,2017,500000000.0,SuperHit
+69,Zee studios,Raazi,Historical drama,4.4,Alia Bhatt,2018,370000000.0,Blockbuster
+70,Salman Khan Films,Ready,Comedy,2.3,Salman Khan,2009,400000000.0,Blockbuster
+71,Amir Khan Productions,Jab Tak Hai Jaan,Drama,1.3,Shah Rukh Khan ,2008,500000000.0,SuperHit
+72,Salman Khan Films,Tubelight,Comedy,3.4,Salman Khan,2017,1000000000.0,Average
+73,Yash Raj Films,Baahubali,Action,1.4,Prabhas,2016,1800000000.0,Blockbuster
+74,Salman Khan Films,Agneepath,Action,2.3,Hritik Roshan,2013,710000000.0,SuperHit
+75,Amir Khan Productions,Badrinath Ki Dulhania,Comedy,3.1,Varun Dhawan,2018,440000000.0,SuperHit
+76,Yash Raj Films,Goliyon Ki Rasleela Ram-Leela,Drama,4.2,Ranveer Singh,2013,880000000.0,Hit
+77,Salman Khan Films,Jai Ho,Comedy,1.2,Salman Khan,2012,650000000.0,Hit
+78,Yash Raj Films,Jolly LLB 2,Drama,3.2,Akshay Kumar,2017,300000000.0,SuperHit
+79,Fox Star Studios,Avengers End Game,Action,4.1,Robert Downy Jr ,2020,25000000000.0,All Time Blockbuster
+80,Yash Raj Films,Bala,Comedy,3.2,Ayushman Khurana,2020,350000000.0,SuperHit
+81,Fox Star Studios,Ra.One,Action,4.2,Shah Rukh Khan ,2012,1300000000.0,Below Average
+82,Amir Khan Productions,Ghajini,Drama,4.2,Amir Khan,2009,520000000.0,Blockbuster
+83,Yash Raj Films,Ae Dil Hai Mushkil,Romance,3.1,Ranveer Kapoor ,2014,700000000.0,SuperHit
+84,Amir Khan Productions,Holiday,Action,2.1,Akshay Kumar,2017,500000000.0,SuperHit
+85,Yash Raj Films,Barfi!,Drama,3.3,Ranveer Kapoor ,2010,400000000.0,SuperHit
+86,Zee studios,Housefull 2,Comedy,1.2,Akshay Kumar,2011,720000000.0,SuperHit
+87,Zee studios,Housefull 3,Comedy,2.4,Akshay Kumar,2013,850000000.0,Hit
+88,T-series,Gold,Sports,3.4,Akshay Kumar,2017,750000000.0,Hit
+89,T-series,Kisi Ka Bhai Kisi Ki Jaan,Drama,4.1,Salman Khan,2023,1000000000.0,Below Average
+90,Zee studios,Sonu Ke Titu Ki Sweety,Comedy,3.1,Kartik Aryan,2021,400000000.0,Blockbuster
+91,Yash Raj Films,Bhaag Milkha Bhaag,Sports,2.3,Farhan Akhtar ,2019,300000000.0,SuperHit
+92,Salman Khan Films,Don 2: The Chase Continues,Action,2.4,Shah Rukh Khan ,2017,760000000.0,Hit
+93,Yash Raj Films,Golmaal 3,Comedy,3.2,Ajay Dewgan,2014,400000000.0,Blockbuster
+94,Zee studios,Pushpa: The Rise (Part 1),Action,3.1,Allu Arjun ,2022,1500000000.0,SuperHit
+95,Yash Raj Films,ABCD 2,Dance,4.2,Varun Dhawan,2019,650000000.0,SuperHit
+96,Salman Khan Films,Ek Villain,Drama,1.2,Siddharth Manhoratra ,2018,390000000.0,SuperHit
+97,Amir Khan Productions,Son Of Sardaar,Comedy,4.2,Ajay Dewgan,2014,400000000.0,SuperHit
+98,T-series,Kaabil,Drama,3.1,Hritik Roshan,2019,350000000.0,Hit
+99,Zee studios,De De Pyaar De,Comedy,3.1,Ajay Dewgan,2018,750000000.0,Hit
+100,T-series,Main tera hero, drama,4.3,Varun Dhawan,2017,2200000000.0,Disaster
+101,T-Series,Hichki,Drama,3.7,Rani Mukherji,2018,2300000000.0,Hit
+102,xyz,tyu,Romantic,4.0,skh,2026,234500000.0,hit
